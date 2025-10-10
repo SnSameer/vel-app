@@ -8,15 +8,8 @@ pipeline{
 		stages{
 				stage ('one'){
 					steps{
-							sh 'sudo yum install httpd -y'
+							echo 'this is master branch'
 			}
 		}	
-				stage('two'){
-					steps{
-							sh 'sudo service httpd start'
-							sh 'sudo op -r index.html /var/www/html/'
-							sh 'sudo chmod -R 777 /var/www/html/'	
-			}
-		}
 	}
 }
