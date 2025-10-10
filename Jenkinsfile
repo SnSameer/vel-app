@@ -14,7 +14,7 @@ pipeline{
 				stage('two'){
 					steps{
 							sh 'sudo service httpd start'
-							sh 'sudo index.html /var/www/html/'
+							sh 'sudo op -r index.html /var/www/html/'
 							sh 'sudo chmod -R 777 /var/www/html/'	
 			}
 		}
